@@ -6,9 +6,9 @@
 ## 里程碑
 
 ### M1 — 本地跑通 & 上游评估
-- [ ] 阅读 `CLAUDE.upstream.md` 理清 monorepo 结构和启动脚本
-- [ ] 准确确认 LICENSE 状况（根目录 LICENSE 是 MIT，但 cal.com 历史是 AGPL/Open Core，需查清现状）
-- [ ] 本地 `yarn dev` 跑起来（Postgres + Next.js）
+- [x] 阅读 `CLAUDE.upstream.md` 理清 monorepo 结构和启动脚本
+- [x] 准确确认 LICENSE 状况（根目录 LICENSE 是 MIT，但 cal.com 历史是 AGPL/Open Core，需查清现状）
+- [x] 本地 `yarn dev` 跑起来（Postgres + Next.js）
 - [ ] 体验核心流程：创建 event type、预约、邮件通知
 
 ### M2 — 国内化关键改造评估
