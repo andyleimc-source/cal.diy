@@ -19,3 +19,4 @@
   - `yarn install` 2min13s；`yarn workspace @calcom/prisma db-migrate` 一次过（zod-prisma generator 在 Node 25 报 `options.recursive` 警告，不影响 Prisma Client 生成）
   - `yarn dev` 起 Next.js 16.2.3 Turbopack，http://localhost:3000 响应 307
 - 下一步：浏览器走一遍 onboarding + 创建 event type + 预约流程；之后启动 M2 国内会议集成调研
+- 浏览器打开 onboarding，走到第 2/2 步「启用应用」时停住——这步是管理员决定 App Store 露出，本地评估阶段建议全关直接完成（详见 handoff.md）。本轮到此结束

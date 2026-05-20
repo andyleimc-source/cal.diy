@@ -12,11 +12,17 @@
 - Dev server 当前还在后台跑（task ID `bmuhmyaxc`），新会话开始时先 `lsof -i :3000` 检查是否还在；不在就 `yarn dev`
 
 ## 下一轮该做什么
-1. 浏览器打开 http://localhost:3000，走 onboarding → 创建账号 → 建一个 event type → 自己预约自己 → 看邮件（dev 环境邮件大概率不发出去，留意控制台日志）
+1. **接着体验主流程**（onboarding 已走到「启用应用」第 2/2 步，已建议全关直接完成）：
+   - 完成进主界面 → 建一个 event type → 自己预约自己 → 看邮件（dev 邮件大概率不发，看控制台日志）
 2. 体验完后启动 **M2**：
    - 接腾讯会议 API 评估 vs Jitsi 自部署 vs 飞书会议（见 `decision.md` 待决策）
    - Outlook 365 / CalDAV 集成测试（Google Calendar 国内不可靠）
 3. 品牌替换（M2 后期）
+
+## 关于「启用应用」步骤的判断（2026-05-20）
+- 这步是管理员决定 App Store 里露出哪些 app 给最终用户
+- 本地评估阶段：**全关，直接完成**。没填 API key 开了也连不上；国内不可用的（GA、Google Calendar、Stripe）开了反而误导
+- 真上线时按 M2 决策开：会议（Jitsi 或自接的腾讯会议）、日历（Outlook / CalDAV）、其他先不开
 
 ## 环境
 - 路径：`/Users/andy/Desktop/calcom/`
