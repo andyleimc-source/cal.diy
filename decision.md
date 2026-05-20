@@ -4,14 +4,12 @@
 
 ---
 
-## 2026-05-20 · 选 cal.com 主仓库而非 cal.diy fork
-- **决策**：用 `github.com/calcom/cal.com` 主仓库自部署，不用社区 fork `cal.diy`
-- **Why**：
-  - 自用、不二次分发 → AGPL 不会被触发（AGPL 只在对外提供网络服务给非组织成员时才有开源义务，员工/官网访客预约不属于）
-  - 主仓库功能更全（团队预约、round-robin、Workflow 自动化邮件，刚好契合"邮件触点"场景）
-  - 社区资料、bug 修复速度比 fork 快
-- **备选**：cal.diy（MIT、剥离企业版）—— 只在需要把源码塞进对外销售产品时才选它
-- **代价**：根目录 LICENSE 显示 MIT，但 cal.com 历史是 Open Core，可能有 AGPL 子模块（待核实）
+## 2026-05-20 · 用 calcom/cal.diy（即原 cal.com 开源仓库）
+- **决策**：用 `github.com/calcom/cal.diy`（GitHub 上 `calcom/cal.com` 自动重定向到这里），fork 到 `andyleimc-source/cal.diy`
+- **背景澄清**：原以为 cal.com（AGPL，Open Core）和 cal.diy（社区 MIT fork）是两个仓库。实际上 cal.com Inc. 已经把整个开源仓库重命名为 cal.diy 并切到 MIT，cal.com 域名只是他们的闭源 SaaS。GitHub URL 互相重定向。
+- **Why**：没有别的选择——这就是当前 cal.com 开源代码的官方所在
+- **License**：纯 MIT，对自用和潜在的"塞进 nocoly"场景都最宽松
+- **代价**：无
 
 ---
 

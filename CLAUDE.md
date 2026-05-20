@@ -1,6 +1,8 @@
-# Cal.com 自部署 for 明道（Mingdao）
+# Cal.diy 自部署 for 明道（Mingdao）
 
-明道国内业务的预约调度系统。基于 cal.com 开源版自部署到国内服务器，替代 Calendly（后者国内访问 + 会议集成不稳）。
+明道国内业务的预约调度系统。基于 cal.diy（原 cal.com 开源版，已 rebrand）自部署到国内服务器，替代 Calendly。
+
+> **命名说明**：本地目录 `calcom`，GitHub 上游 `calcom/cal.diy`，历史上叫 cal.com。Cal.com Inc. 已把开源仓库改名为 cal.diy 并切换到 MIT；cal.com 域名是他们的闭源 SaaS。三个名字指同一个东西。
 
 ## 目标
 - 替代 Calendly，给 mingdao 国内业务用
