@@ -43,4 +43,4 @@
 - 中文沟通，结论在前
 - 花钱动作（云资源、API 调用）执行前确认
 - 代码/文档改完直接 commit
-- `cp` = commit+push；`cps` = commit+push+部署
+- `gp` = commit+push
